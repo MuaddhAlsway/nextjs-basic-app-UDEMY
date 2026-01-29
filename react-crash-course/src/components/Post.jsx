@@ -1,15 +1,12 @@
-const posts = [
-  { name: 'Muaddh', content: 'Next js is more powerful than React' },
-  { name: 'Ahmed', content: 'React.js is awesome' },
-];
 
-const Post = () => {
-  const randomPost = posts[Math.floor(Math.random() * posts.length)];
-
+import classes from './Post.module.css'
+const Post = (props) => {
+  
+  
   return (
-    <div>
-      <p>{randomPost.name}</p>
-      <p>{randomPost.content}</p>
+    <div className={classes.post}>
+      <p className={classes.author}>{props.author}</p>
+      <p className={classes.body}>{props.body}</p>
     </div>
   );
 };
